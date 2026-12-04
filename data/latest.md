@@ -1,23 +1,23 @@
 # OKX USDT永续合约行情快照
 
-北京时间：2026-12-04T08:34:31+08:00
+北京时间：2026-12-04T08:49:35+08:00
 
 行情源：OKX-USDT-SWAP，技术指标仅基于已收盘K线。非直接交易指令。
 
 | 币种 | 最新价 | 24h涨跌 | 15m结构提示 | 15m布林扩张 | 15m量比 |
 |---|---:|---:|---|---|---:|
-| BTCUSDT | 53295.7 | -9.9955% | LH / LL | False | 0.653 |
-| ETHUSDT | 1623.44 | -1.9958% | LH / LL | False | 0.715 |
-| SOLUSDT | 69.58 | -1.6259% | HH / LL | False | 0.796 |
-| XRPUSDT | 0.8628 | -7.2458% | HH / LL | False | 1.04 |
-| LTCUSDT | 40.4 | -3.0478% | LH / HL | False | 1.057 |
-| ADAUSDT | 0.142 | -0.9763% | LH / HL | False | 1.05 |
-| BCHUSDT | 208.88 | -2.6246% | LH / HL | False | 1.011 |
-| LINKUSDT | 8.685 | -2.0526% | LH / HL | False | 0.812 |
-| DOGEUSDT | 0.05714 | -1.2273% | LH / HL | False | 1.117 |
-| AVAXUSDT | 6.296 | -1.7171% | LH / HL | False | 0.976 |
-| SUIUSDT | 0.6577 | -0.5594% | LH / HL | False | 0.953 |
-| BNBUSDT | 523.69 | -6.5907% | HH / LL | False | 0.867 |
+| BTCUSDT | 53058.3 | -10.3551% | LH / LL | False | 0.488 |
+| ETHUSDT | 1616.75 | -2.4203% | LH / LL | False | 0.404 |
+| SOLUSDT | 69.45 | -2.0451% | HH / HL | False | 0.641 |
+| XRPUSDT | 0.8621 | -7.2911% | HH / LL | False | 0.64 |
+| LTCUSDT | 40.28 | -3.2429% | LH / HL | False | 0.59 |
+| ADAUSDT | 0.1416 | -1.2552% | LH / HL | False | 0.382 |
+| BCHUSDT | 208.0 | -2.9941% | LH / HL | False | 0.656 |
+| LINKUSDT | 8.685 | -1.9087% | LH / HL | False | 0.473 |
+| DOGEUSDT | 0.05713 | -1.2446% | LH / HL | False | 0.749 |
+| AVAXUSDT | 6.285 | -1.9959% | LH / HL | False | 0.373 |
+| SUIUSDT | 0.6577 | -0.5594% | LH / HL | False | 0.459 |
+| BNBUSDT | 522.27 | -6.8656% | HH / LL | False | 0.375 |
 
 注意：OKX价格不能直接当作其他交易所的精确委托价。结构指标为提示，非确认信号。
 
