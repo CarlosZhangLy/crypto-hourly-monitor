@@ -1,8 +1,8 @@
 {
   "source": "OKX USDT-margined perpetual SWAP market REST API",
   "source_url": "https://www.okx.com",
-  "generated_utc": "2027-01-02T04:19:23+00:00",
-  "generated_beijing": "2027-01-02T12:19:23+08:00",
+  "generated_utc": "2027-01-02T04:34:18+00:00",
+  "generated_beijing": "2027-01-02T12:34:18+08:00",
   "intervals": [
     "5m",
     "15m",
@@ -16,27 +16,22 @@
       "priority": "core",
       "intervals": {
         "5m": {
-          "bar_time_bj": "2027-01-02T12:10:00+08:00",
-          "closed_candle_close": 47126.3,
-          "ema20": 47221.1862455549,
-          "ema50": 47271.2885024152,
-          "atr14": 94.1357142857,
-          "bb20_upper": 47347.0830970458,
-          "bb20_middle": 47236.46,
-          "bb20_lower": 47125.8369029542,
-          "bb_width_pct": 0.4684,
-          "bb_upper_change_pct_of_price_per_bar": 0.00766,
-          "bb_lower_change_pct_of_price_per_bar": -0.039489,
-          "bb_expanding": true,
+          "bar_time_bj": "2027-01-02T12:25:00+08:00",
+          "closed_candle_close": 47157.1,
+          "ema20": 47198.9769249329,
+          "ema50": 47254.7882841719,
+          "atr14": 73.9428571429,
+          "bb20_upper": 47349.8455921916,
+          "bb20_middle": 47218.49,
+          "bb20_lower": 47087.1344078084,
+          "bb_width_pct": 0.5564,
+          "bb_upper_change_pct_of_price_per_bar": -0.003548,
+          "bb_lower_change_pct_of_price_per_bar": -0.014923,
+          "bb_expanding": false,
           "bb_uptrend_expansion": false,
-          "bb_downtrend_expansion": false,
-          "volume_ratio_vs_prior20": 1.853,
+          "bb_downtrend_expansion": true,
+          "volume_ratio_vs_prior20": 0.496,
           "last_pivots": [
-            {
-              "type": "L",
-              "price": 47093.4,
-              "time": "2027-01-02T06:40:00+08:00"
-            },
             {
               "type": "L",
               "price": 46946.8,
@@ -91,10 +86,15 @@
               "type": "H",
               "price": 47366.0,
               "time": "2027-01-02T11:40:00+08:00"
+            },
+            {
+              "type": "L",
+              "price": 47080.0,
+              "time": "2027-01-02T12:10:00+08:00"
             }
           ],
           "recent_swing_high": 47402.4,
-          "recent_swing_low": 47114.4,
+          "recent_swing_low": 47080.0,
           "close_above_prior20_high": false,
           "close_below_prior20_low": false,
           "latest_pivot_highs": [
@@ -112,34 +112,34 @@
           "latest_pivot_lows": [
             {
               "type": "L",
-              "price": 47154.2,
-              "time": "2027-01-02T10:25:00+08:00"
+              "price": 47114.4,
+              "time": "2027-01-02T11:00:00+08:00"
             },
             {
               "type": "L",
-              "price": 47114.4,
-              "time": "2027-01-02T11:00:00+08:00"
+              "price": 47080.0,
+              "time": "2027-01-02T12:10:00+08:00"
             }
           ],
           "structure_hint": "LH / LL",
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         },
         "15m": {
-          "bar_time_bj": "2027-01-02T12:00:00+08:00",
-          "closed_candle_close": 47126.3,
-          "ema20": 47310.864930071,
-          "ema50": 47851.0126149022,
-          "atr14": 183.9,
-          "bb20_upper": 47524.7842324919,
-          "bb20_middle": 47116.385,
-          "bb20_lower": 46707.9857675081,
-          "bb_width_pct": 1.7336,
-          "bb_upper_change_pct_of_price_per_bar": -0.028685,
-          "bb_lower_change_pct_of_price_per_bar": -0.003314,
+          "bar_time_bj": "2027-01-02T12:15:00+08:00",
+          "closed_candle_close": 47157.1,
+          "ema20": 47296.2176055928,
+          "ema50": 47822.6343088826,
+          "atr14": 171.8714285714,
+          "bb20_upper": 47527.9636314649,
+          "bb20_middle": 47119.27,
+          "bb20_lower": 46710.5763685351,
+          "bb_width_pct": 1.7347,
+          "bb_upper_change_pct_of_price_per_bar": 0.006742,
+          "bb_lower_change_pct_of_price_per_bar": 0.005494,
           "bb_expanding": false,
-          "bb_uptrend_expansion": false,
-          "bb_downtrend_expansion": true,
-          "volume_ratio_vs_prior20": 0.727,
+          "bb_uptrend_expansion": true,
+          "bb_downtrend_expansion": false,
+          "volume_ratio_vs_prior20": 0.452,
           "last_pivots": [
             {
               "type": "L",
@@ -202,7 +202,7 @@
               "time": "2027-01-02T11:00:00+08:00"
             }
           ],
-          "recent_swing_high": 47580.0,
+          "recent_swing_high": 47480.2,
           "recent_swing_low": 46367.0,
           "close_above_prior20_high": false,
           "close_below_prior20_low": false,
@@ -561,54 +561,30 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         }
       },
-      "last_price": 47146.1,
-      "price_change_pct_24h": -4.2285,
+      "last_price": 47067.6,
+      "price_change_pct_24h": -4.2762,
       "high_24h": 49643.5,
       "low_24h": 46367.0,
-      "turnover_usdt_24h_approx": 5884919634.58,
-      "ticker_time_bj": "2027-01-02T12:19:22+08:00",
+      "turnover_usdt_24h_approx": 5900474402.69,
+      "ticker_time_bj": "2027-01-02T12:34:18+08:00",
       "five_minute_structure": {
         "status": "break_watch",
         "confirmed": false,
-        "atr14": 94.1357142857,
-        "latest_closed_bar": "2027-01-02T12:10:00+08:00",
+        "atr14": 73.9428571429,
+        "latest_closed_bar": "2027-01-02T12:25:00+08:00",
         "last_pivot_high": 47366.0,
-        "last_pivot_low": 47114.4,
+        "last_pivot_low": 47080.0,
         "side": "short",
-        "break_bar": "2027-01-02T11:00:00+08:00",
-        "break_level": 47154.2,
-        "bars_since_break": 14,
+        "break_bar": "2027-01-02T12:15:00+08:00",
+        "break_level": 47114.4,
+        "bars_since_break": 2,
         "retest_touched": true,
         "retest_pivot_confirmed": false,
         "structure_hl_lh": false,
-        "regained_level": true,
+        "regained_level": false,
         "structure_label": "rule_confirmed_break_and_retest_not_BOS_CHoCH"
       },
       "five_minute_candles": [
-        {
-          "time": "2027-01-02T07:15:00+08:00",
-          "open": 47277.1,
-          "high": 47382.2,
-          "low": 46946.8,
-          "close": 47382.1,
-          "quote_volume": 111529006.07395
-        },
-        {
-          "time": "2027-01-02T07:20:00+08:00",
-          "open": 47382.2,
-          "high": 47480.2,
-          "low": 47350.0,
-          "close": 47361.6,
-          "quote_volume": 34409588.71491
-        },
-        {
-          "time": "2027-01-02T07:25:00+08:00",
-          "open": 47361.5,
-          "high": 47386.9,
-          "low": 47058.0,
-          "close": 47099.4,
-          "quote_volume": 42892967.7923
-        },
         {
           "time": "2027-01-02T07:30:00+08:00",
           "open": 47099.5,
@@ -1064,6 +1040,30 @@
           "low": 47080.0,
           "close": 47126.3,
           "quote_volume": 27465137.90112
+        },
+        {
+          "time": "2027-01-02T12:15:00+08:00",
+          "open": 47126.3,
+          "high": 47182.9,
+          "low": 47105.9,
+          "close": 47110.0,
+          "quote_volume": 17665278.30871
+        },
+        {
+          "time": "2027-01-02T12:20:00+08:00",
+          "open": 47110.0,
+          "high": 47136.6,
+          "low": 47086.0,
+          "close": 47134.9,
+          "quote_volume": 13850980.38852
+        },
+        {
+          "time": "2027-01-02T12:25:00+08:00",
+          "open": 47134.9,
+          "high": 47176.1,
+          "low": 47116.7,
+          "close": 47157.1,
+          "quote_volume": 7604421.51584
         }
       ]
     },
@@ -1072,27 +1072,22 @@
       "priority": "core",
       "intervals": {
         "5m": {
-          "bar_time_bj": "2027-01-02T12:10:00+08:00",
-          "closed_candle_close": 1538.24,
-          "ema20": 1543.3445002998,
-          "ema50": 1547.1634586789,
-          "atr14": 3.2892857143,
-          "bb20_upper": 1547.9063113404,
-          "bb20_middle": 1543.66,
-          "bb20_lower": 1539.4136886596,
-          "bb_width_pct": 0.5502,
-          "bb_upper_change_pct_of_price_per_bar": 0.013058,
-          "bb_lower_change_pct_of_price_per_bar": -0.067276,
-          "bb_expanding": true,
+          "bar_time_bj": "2027-01-02T12:25:00+08:00",
+          "closed_candle_close": 1539.32,
+          "ema20": 1542.1613914469,
+          "ema50": 1546.17121858,
+          "atr14": 2.6242857143,
+          "bb20_upper": 1547.9272873034,
+          "bb20_middle": 1542.694,
+          "bb20_lower": 1537.4607126966,
+          "bb_width_pct": 0.6785,
+          "bb_upper_change_pct_of_price_per_bar": -0.002485,
+          "bb_lower_change_pct_of_price_per_bar": -0.028893,
+          "bb_expanding": false,
           "bb_uptrend_expansion": false,
-          "bb_downtrend_expansion": false,
-          "volume_ratio_vs_prior20": 3.391,
+          "bb_downtrend_expansion": true,
+          "volume_ratio_vs_prior20": 0.415,
           "last_pivots": [
-            {
-              "type": "L",
-              "price": 1549.35,
-              "time": "2027-01-02T06:40:00+08:00"
-            },
             {
               "type": "L",
               "price": 1541.8,
@@ -1147,12 +1142,17 @@
               "type": "H",
               "price": 1547.84,
               "time": "2027-01-02T11:35:00+08:00"
+            },
+            {
+              "type": "L",
+              "price": 1536.41,
+              "time": "2027-01-02T12:10:00+08:00"
             }
           ],
           "recent_swing_high": 1548.6,
-          "recent_swing_low": 1538.64,
+          "recent_swing_low": 1536.41,
           "close_above_prior20_high": false,
-          "close_below_prior20_low": true,
+          "close_below_prior20_low": false,
           "latest_pivot_highs": [
             {
               "type": "H",
@@ -1168,34 +1168,34 @@
           "latest_pivot_lows": [
             {
               "type": "L",
-              "price": 1542.36,
-              "time": "2027-01-02T10:25:00+08:00"
+              "price": 1538.64,
+              "time": "2027-01-02T11:05:00+08:00"
             },
             {
               "type": "L",
-              "price": 1538.64,
-              "time": "2027-01-02T11:05:00+08:00"
+              "price": 1536.41,
+              "time": "2027-01-02T12:10:00+08:00"
             }
           ],
           "structure_hint": "LH / LL",
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         },
         "15m": {
-          "bar_time_bj": "2027-01-02T12:00:00+08:00",
-          "closed_candle_close": 1538.24,
-          "ema20": 1549.0152482997,
-          "ema50": 1567.7919968572,
-          "atr14": 6.4557142857,
-          "bb20_upper": 1554.2312453418,
-          "bb20_middle": 1543.0615,
-          "bb20_lower": 1531.8917546582,
-          "bb_width_pct": 1.4477,
-          "bb_upper_change_pct_of_price_per_bar": -0.071687,
-          "bb_lower_change_pct_of_price_per_bar": -0.017766,
+          "bar_time_bj": "2027-01-02T12:15:00+08:00",
+          "closed_candle_close": 1539.32,
+          "ema20": 1548.0918599688,
+          "ema50": 1566.6634445399,
+          "atr14": 6.0485714286,
+          "bb20_upper": 1554.0031355781,
+          "bb20_middle": 1542.766,
+          "bb20_lower": 1531.5288644219,
+          "bb_width_pct": 1.4568,
+          "bb_upper_change_pct_of_price_per_bar": -0.014819,
+          "bb_lower_change_pct_of_price_per_bar": -0.023575,
           "bb_expanding": false,
           "bb_uptrend_expansion": false,
           "bb_downtrend_expansion": true,
-          "volume_ratio_vs_prior20": 0.802,
+          "volume_ratio_vs_prior20": 0.311,
           "last_pivots": [
             {
               "type": "H",
@@ -1258,7 +1258,7 @@
               "time": "2027-01-02T11:00:00+08:00"
             }
           ],
-          "recent_swing_high": 1563.7,
+          "recent_swing_high": 1557.89,
           "recent_swing_low": 1524.19,
           "close_above_prior20_high": false,
           "close_below_prior20_low": false,
@@ -1617,54 +1617,30 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         }
       },
-      "last_price": 1538.27,
-      "price_change_pct_24h": -3.3538,
+      "last_price": 1536.99,
+      "price_change_pct_24h": -3.3175,
       "high_24h": 1630.0,
       "low_24h": 1524.19,
-      "turnover_usdt_24h_approx": 5210444720.4,
-      "ticker_time_bj": "2027-01-02T12:19:23+08:00",
+      "turnover_usdt_24h_approx": 5222315834.01,
+      "ticker_time_bj": "2027-01-02T12:34:18+08:00",
       "five_minute_structure": {
         "status": "break_watch",
         "confirmed": false,
-        "atr14": 3.2892857143,
-        "latest_closed_bar": "2027-01-02T12:10:00+08:00",
+        "atr14": 2.6242857143,
+        "latest_closed_bar": "2027-01-02T12:25:00+08:00",
         "last_pivot_high": 1547.84,
-        "last_pivot_low": 1538.64,
+        "last_pivot_low": 1536.41,
         "side": "short",
         "break_bar": "2027-01-02T12:10:00+08:00",
         "break_level": 1538.64,
-        "bars_since_break": 0,
-        "retest_touched": false,
+        "bars_since_break": 3,
+        "retest_touched": true,
         "retest_pivot_confirmed": false,
         "structure_hl_lh": false,
-        "regained_level": true,
+        "regained_level": false,
         "structure_label": "rule_confirmed_break_and_retest_not_BOS_CHoCH"
       },
       "five_minute_candles": [
-        {
-          "time": "2027-01-02T07:15:00+08:00",
-          "open": 1552.0,
-          "high": 1553.46,
-          "low": 1541.8,
-          "close": 1553.46,
-          "quote_volume": 106462377.64593
-        },
-        {
-          "time": "2027-01-02T07:20:00+08:00",
-          "open": 1553.46,
-          "high": 1557.89,
-          "low": 1552.56,
-          "close": 1553.04,
-          "quote_volume": 29757587.79654
-        },
-        {
-          "time": "2027-01-02T07:25:00+08:00",
-          "open": 1553.04,
-          "high": 1553.81,
-          "low": 1543.01,
-          "close": 1545.23,
-          "quote_volume": 35354507.866
-        },
         {
           "time": "2027-01-02T07:30:00+08:00",
           "open": 1545.24,
@@ -2120,6 +2096,30 @@
           "low": 1536.41,
           "close": 1538.24,
           "quote_volume": 31823667.2243
+        },
+        {
+          "time": "2027-01-02T12:15:00+08:00",
+          "open": 1538.24,
+          "high": 1539.58,
+          "low": 1537.71,
+          "close": 1537.8,
+          "quote_volume": 8000466.68481
+        },
+        {
+          "time": "2027-01-02T12:20:00+08:00",
+          "open": 1537.8,
+          "high": 1540.14,
+          "low": 1536.79,
+          "close": 1539.08,
+          "quote_volume": 9234974.78013
+        },
+        {
+          "time": "2027-01-02T12:25:00+08:00",
+          "open": 1539.08,
+          "high": 1540.35,
+          "low": 1538.8,
+          "close": 1539.32,
+          "quote_volume": 4390405.30882
         }
       ]
     },
@@ -2128,21 +2128,21 @@
       "priority": "core",
       "intervals": {
         "5m": {
-          "bar_time_bj": "2027-01-02T12:10:00+08:00",
-          "closed_candle_close": 57.85,
-          "ema20": 57.9549012955,
-          "ema50": 58.1236849001,
-          "atr14": 0.135,
-          "bb20_upper": 58.1375371253,
-          "bb20_middle": 57.9355,
-          "bb20_lower": 57.7334628747,
-          "bb_width_pct": 0.6975,
-          "bb_upper_change_pct_of_price_per_bar": -0.046262,
-          "bb_lower_change_pct_of_price_per_bar": -0.002139,
+          "bar_time_bj": "2027-01-02T12:25:00+08:00",
+          "closed_candle_close": 57.84,
+          "ema20": 57.9202537501,
+          "ema50": 58.0877450491,
+          "atr14": 0.1185714286,
+          "bb20_upper": 58.1060269405,
+          "bb20_middle": 57.9065,
+          "bb20_lower": 57.7069730595,
+          "bb_width_pct": 0.6891,
+          "bb_upper_change_pct_of_price_per_bar": -0.004056,
+          "bb_lower_change_pct_of_price_per_bar": -0.011504,
           "bb_expanding": false,
           "bb_uptrend_expansion": false,
           "bb_downtrend_expansion": true,
-          "volume_ratio_vs_prior20": 0.923,
+          "volume_ratio_vs_prior20": 0.43,
           "last_pivots": [
             {
               "type": "H",
@@ -2237,21 +2237,21 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         },
         "15m": {
-          "bar_time_bj": "2027-01-02T12:00:00+08:00",
-          "closed_candle_close": 57.85,
-          "ema20": 58.2096075374,
-          "ema50": 58.9666790124,
-          "atr14": 0.2735714286,
-          "bb20_upper": 58.5875124583,
-          "bb20_middle": 57.9855,
-          "bb20_lower": 57.3834875417,
-          "bb_width_pct": 2.0764,
-          "bb_upper_change_pct_of_price_per_bar": -0.148177,
-          "bb_lower_change_pct_of_price_per_bar": 0.021988,
+          "bar_time_bj": "2027-01-02T12:15:00+08:00",
+          "closed_candle_close": 57.84,
+          "ema20": 58.1744033363,
+          "ema50": 58.9211618083,
+          "atr14": 0.2607142857,
+          "bb20_upper": 58.5390679425,
+          "bb20_middle": 57.9595,
+          "bb20_lower": 57.3799320575,
+          "bb_width_pct": 1.9999,
+          "bb_upper_change_pct_of_price_per_bar": -0.083756,
+          "bb_lower_change_pct_of_price_per_bar": -0.006147,
           "bb_expanding": false,
           "bb_uptrend_expansion": false,
-          "bb_downtrend_expansion": false,
-          "volume_ratio_vs_prior20": 0.325,
+          "bb_downtrend_expansion": true,
+          "volume_ratio_vs_prior20": 0.585,
           "last_pivots": [
             {
               "type": "L",
@@ -2314,7 +2314,7 @@
               "time": "2027-01-02T11:15:00+08:00"
             }
           ],
-          "recent_swing_high": 58.97,
+          "recent_swing_high": 58.92,
           "recent_swing_low": 57.15,
           "close_above_prior20_high": false,
           "close_below_prior20_low": false,
@@ -2673,23 +2673,23 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         }
       },
-      "last_price": 57.83,
-      "price_change_pct_24h": -3.4558,
+      "last_price": 57.75,
+      "price_change_pct_24h": -3.4442,
       "high_24h": 61.29,
       "low_24h": 57.15,
-      "turnover_usdt_24h_approx": 596149016.69,
-      "ticker_time_bj": "2027-01-02T12:19:24+08:00",
+      "turnover_usdt_24h_approx": 598989513.04,
+      "ticker_time_bj": "2027-01-02T12:34:19+08:00",
       "five_minute_structure": {
         "status": "break_watch",
         "confirmed": false,
-        "atr14": 0.135,
-        "latest_closed_bar": "2027-01-02T12:10:00+08:00",
+        "atr14": 0.1185714286,
+        "latest_closed_bar": "2027-01-02T12:25:00+08:00",
         "last_pivot_high": 58.03,
         "last_pivot_low": 57.74,
         "side": "long",
         "break_bar": "2027-01-02T11:35:00+08:00",
         "break_level": 58.03,
-        "bars_since_break": 7,
+        "bars_since_break": 10,
         "retest_touched": true,
         "retest_pivot_confirmed": false,
         "structure_hl_lh": false,
@@ -2697,30 +2697,6 @@
         "structure_label": "rule_confirmed_break_and_retest_not_BOS_CHoCH"
       },
       "five_minute_candles": [
-        {
-          "time": "2027-01-02T07:15:00+08:00",
-          "open": 58.59,
-          "high": 58.78,
-          "low": 58.35,
-          "close": 58.78,
-          "quote_volume": 8873167.9133
-        },
-        {
-          "time": "2027-01-02T07:20:00+08:00",
-          "open": 58.77,
-          "high": 58.92,
-          "low": 58.69,
-          "close": 58.72,
-          "quote_volume": 4515657.4309
-        },
-        {
-          "time": "2027-01-02T07:25:00+08:00",
-          "open": 58.72,
-          "high": 58.75,
-          "low": 58.32,
-          "close": 58.36,
-          "quote_volume": 5179968.3984
-        },
         {
           "time": "2027-01-02T07:30:00+08:00",
           "open": 58.36,
@@ -3176,6 +3152,30 @@
           "low": 57.81,
           "close": 57.85,
           "quote_volume": 1367953.8104
+        },
+        {
+          "time": "2027-01-02T12:15:00+08:00",
+          "open": 57.86,
+          "high": 57.91,
+          "low": 57.8,
+          "close": 57.8,
+          "quote_volume": 1814843.9548
+        },
+        {
+          "time": "2027-01-02T12:20:00+08:00",
+          "open": 57.81,
+          "high": 57.87,
+          "low": 57.77,
+          "close": 57.82,
+          "quote_volume": 2783468.8502
+        },
+        {
+          "time": "2027-01-02T12:25:00+08:00",
+          "open": 57.82,
+          "high": 57.87,
+          "low": 57.8,
+          "close": 57.84,
+          "quote_volume": 694702.121
         }
       ]
     },
@@ -3184,21 +3184,21 @@
       "priority": "core",
       "intervals": {
         "5m": {
-          "bar_time_bj": "2027-01-02T12:10:00+08:00",
-          "closed_candle_close": 0.7224,
-          "ema20": 0.7223718622,
-          "ema50": 0.7238834581,
-          "atr14": 0.00145,
-          "bb20_upper": 0.7237729417,
-          "bb20_middle": 0.722195,
-          "bb20_lower": 0.7206170583,
-          "bb_width_pct": 0.437,
-          "bb_upper_change_pct_of_price_per_bar": -0.030106,
-          "bb_lower_change_pct_of_price_per_bar": 0.010726,
+          "bar_time_bj": "2027-01-02T12:25:00+08:00",
+          "closed_candle_close": 0.7229,
+          "ema20": 0.7224525719,
+          "ema50": 0.7237229395,
+          "atr14": 0.0012785714,
+          "bb20_upper": 0.723736033,
+          "bb20_middle": 0.722235,
+          "bb20_lower": 0.720733967,
+          "bb_width_pct": 0.4157,
+          "bb_upper_change_pct_of_price_per_bar": 0.009066,
+          "bb_lower_change_pct_of_price_per_bar": 0.011684,
           "bb_expanding": false,
-          "bb_uptrend_expansion": false,
+          "bb_uptrend_expansion": true,
           "bb_downtrend_expansion": false,
-          "volume_ratio_vs_prior20": 0.841,
+          "volume_ratio_vs_prior20": 0.532,
           "last_pivots": [
             {
               "type": "H",
@@ -3261,7 +3261,7 @@
               "time": "2027-01-02T11:45:00+08:00"
             }
           ],
-          "recent_swing_high": 0.7244,
+          "recent_swing_high": 0.7241,
           "recent_swing_low": 0.7201,
           "close_above_prior20_high": false,
           "close_below_prior20_low": false,
@@ -3293,21 +3293,21 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         },
         "15m": {
-          "bar_time_bj": "2027-01-02T12:00:00+08:00",
-          "closed_candle_close": 0.7224,
-          "ema20": 0.7247322423,
-          "ema50": 0.7321759285,
-          "atr14": 0.0028071429,
-          "bb20_upper": 0.7282261343,
-          "bb20_middle": 0.722495,
-          "bb20_lower": 0.7167638657,
-          "bb_width_pct": 1.5865,
-          "bb_upper_change_pct_of_price_per_bar": -0.108392,
-          "bb_lower_change_pct_of_price_per_bar": 0.029488,
+          "bar_time_bj": "2027-01-02T12:15:00+08:00",
+          "closed_candle_close": 0.7229,
+          "ema20": 0.7245577232,
+          "ema50": 0.7318045454,
+          "atr14": 0.0025571429,
+          "bb20_upper": 0.7277295572,
+          "bb20_middle": 0.72231,
+          "bb20_lower": 0.7168904428,
+          "bb_width_pct": 1.5006,
+          "bb_upper_change_pct_of_price_per_bar": -0.068692,
+          "bb_lower_change_pct_of_price_per_bar": 0.01751,
           "bb_expanding": false,
           "bb_uptrend_expansion": false,
           "bb_downtrend_expansion": false,
-          "volume_ratio_vs_prior20": 0.33,
+          "volume_ratio_vs_prior20": 0.307,
           "last_pivots": [
             {
               "type": "H",
@@ -3729,23 +3729,23 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         }
       },
-      "last_price": 0.7227,
-      "price_change_pct_24h": -2.4038,
+      "last_price": 0.7214,
+      "price_change_pct_24h": -2.4872,
       "high_24h": 0.7555,
       "low_24h": 0.7161,
-      "turnover_usdt_24h_approx": 148698714.28,
-      "ticker_time_bj": "2027-01-02T12:19:25+08:00",
+      "turnover_usdt_24h_approx": 148902630.93,
+      "ticker_time_bj": "2027-01-02T12:34:21+08:00",
       "five_minute_structure": {
         "status": "break_watch",
         "confirmed": false,
-        "atr14": 0.00145,
-        "latest_closed_bar": "2027-01-02T12:10:00+08:00",
+        "atr14": 0.0012785714,
+        "latest_closed_bar": "2027-01-02T12:25:00+08:00",
         "last_pivot_high": 0.7241,
         "last_pivot_low": 0.7206,
         "side": "short",
         "break_bar": "2027-01-02T11:00:00+08:00",
         "break_level": 0.7218,
-        "bars_since_break": 14,
+        "bars_since_break": 17,
         "retest_touched": true,
         "retest_pivot_confirmed": false,
         "structure_hl_lh": true,
@@ -3753,30 +3753,6 @@
         "structure_label": "rule_confirmed_break_and_retest_not_BOS_CHoCH"
       },
       "five_minute_candles": [
-        {
-          "time": "2027-01-02T07:15:00+08:00",
-          "open": 0.7282,
-          "high": 0.7296,
-          "low": 0.725,
-          "close": 0.7296,
-          "quote_volume": 1762037.4263
-        },
-        {
-          "time": "2027-01-02T07:20:00+08:00",
-          "open": 0.7297,
-          "high": 0.7312,
-          "low": 0.7292,
-          "close": 0.7299,
-          "quote_volume": 621868.3481
-        },
-        {
-          "time": "2027-01-02T07:25:00+08:00",
-          "open": 0.7299,
-          "high": 0.7301,
-          "low": 0.726,
-          "close": 0.7266,
-          "quote_volume": 582530.0485
-        },
         {
           "time": "2027-01-02T07:30:00+08:00",
           "open": 0.7266,
@@ -4232,6 +4208,30 @@
           "low": 0.7217,
           "close": 0.7224,
           "quote_volume": 342518.4655
+        },
+        {
+          "time": "2027-01-02T12:15:00+08:00",
+          "open": 0.7225,
+          "high": 0.7231,
+          "low": 0.7221,
+          "close": 0.7224,
+          "quote_volume": 238115.0897
+        },
+        {
+          "time": "2027-01-02T12:20:00+08:00",
+          "open": 0.7223,
+          "high": 0.7233,
+          "low": 0.7221,
+          "close": 0.7227,
+          "quote_volume": 255001.4187
+        },
+        {
+          "time": "2027-01-02T12:25:00+08:00",
+          "open": 0.7227,
+          "high": 0.7234,
+          "low": 0.7226,
+          "close": 0.7229,
+          "quote_volume": 216678.4586
         }
       ]
     },
@@ -4240,21 +4240,21 @@
       "priority": "core",
       "intervals": {
         "5m": {
-          "bar_time_bj": "2027-01-02T12:10:00+08:00",
-          "closed_candle_close": 38.56,
-          "ema20": 38.6114451977,
-          "ema50": 38.7740820392,
-          "atr14": 0.1085714286,
-          "bb20_upper": 38.7591419995,
-          "bb20_middle": 38.6015,
-          "bb20_lower": 38.4438580005,
-          "bb_width_pct": 0.8168,
-          "bb_upper_change_pct_of_price_per_bar": -0.105924,
-          "bb_lower_change_pct_of_price_per_bar": 0.035904,
+          "bar_time_bj": "2027-01-02T12:25:00+08:00",
+          "closed_candle_close": 38.61,
+          "ema20": 38.5939574275,
+          "ema50": 38.7468388704,
+          "atr14": 0.1078571429,
+          "bb20_upper": 38.6834590833,
+          "bb20_middle": 38.5735,
+          "bb20_lower": 38.4635409167,
+          "bb_width_pct": 0.5701,
+          "bb_upper_change_pct_of_price_per_bar": -0.003232,
+          "bb_lower_change_pct_of_price_per_bar": 0.000642,
           "bb_expanding": false,
           "bb_uptrend_expansion": false,
           "bb_downtrend_expansion": false,
-          "volume_ratio_vs_prior20": 1.229,
+          "volume_ratio_vs_prior20": 0.325,
           "last_pivots": [
             {
               "type": "H",
@@ -4317,7 +4317,7 @@
               "time": "2027-01-02T11:55:00+08:00"
             }
           ],
-          "recent_swing_high": 38.89,
+          "recent_swing_high": 38.78,
           "recent_swing_low": 38.46,
           "close_above_prior20_high": false,
           "close_below_prior20_low": false,
@@ -4349,27 +4349,22 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         },
         "15m": {
-          "bar_time_bj": "2027-01-02T12:00:00+08:00",
-          "closed_candle_close": 38.56,
-          "ema20": 38.8286096846,
-          "ema50": 39.2842077518,
-          "atr14": 0.2121428571,
-          "bb20_upper": 39.0964726553,
-          "bb20_middle": 38.7125,
-          "bb20_lower": 38.3285273447,
-          "bb_width_pct": 1.9837,
-          "bb_upper_change_pct_of_price_per_bar": -0.051863,
-          "bb_lower_change_pct_of_price_per_bar": -0.038904,
+          "bar_time_bj": "2027-01-02T12:15:00+08:00",
+          "closed_candle_close": 38.61,
+          "ema20": 38.8077847384,
+          "ema50": 39.2558629272,
+          "atr14": 0.1971428571,
+          "bb20_upper": 39.0693954277,
+          "bb20_middle": 38.6965,
+          "bb20_lower": 38.3236045723,
+          "bb_width_pct": 1.9273,
+          "bb_upper_change_pct_of_price_per_bar": -0.07013,
+          "bb_lower_change_pct_of_price_per_bar": -0.01275,
           "bb_expanding": false,
           "bb_uptrend_expansion": false,
           "bb_downtrend_expansion": true,
-          "volume_ratio_vs_prior20": 0.439,
+          "volume_ratio_vs_prior20": 0.313,
           "last_pivots": [
-            {
-              "type": "L",
-              "price": 39.46,
-              "time": "2027-01-01T13:45:00+08:00"
-            },
             {
               "type": "H",
               "price": 39.84,
@@ -4424,9 +4419,14 @@
               "type": "H",
               "price": 38.95,
               "time": "2027-01-02T10:15:00+08:00"
+            },
+            {
+              "type": "L",
+              "price": 38.46,
+              "time": "2027-01-02T11:30:00+08:00"
             }
           ],
-          "recent_swing_high": 39.29,
+          "recent_swing_high": 39.24,
           "recent_swing_low": 38.4,
           "close_above_prior20_high": false,
           "close_below_prior20_low": false,
@@ -4445,16 +4445,16 @@
           "latest_pivot_lows": [
             {
               "type": "L",
-              "price": 39.52,
-              "time": "2027-01-02T05:30:00+08:00"
+              "price": 38.4,
+              "time": "2027-01-02T09:15:00+08:00"
             },
             {
               "type": "L",
-              "price": 38.4,
-              "time": "2027-01-02T09:15:00+08:00"
+              "price": 38.46,
+              "time": "2027-01-02T11:30:00+08:00"
             }
           ],
-          "structure_hint": "LH / LL",
+          "structure_hint": "LH / HL",
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         },
         "1h": {
@@ -4785,23 +4785,23 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         }
       },
-      "last_price": 38.53,
-      "price_change_pct_24h": -2.7266,
+      "last_price": 38.57,
+      "price_change_pct_24h": -2.4532,
       "high_24h": 40.8,
       "low_24h": 38.4,
-      "turnover_usdt_24h_approx": 21045521.39,
-      "ticker_time_bj": "2027-01-02T12:19:25+08:00",
+      "turnover_usdt_24h_approx": 21022983.48,
+      "ticker_time_bj": "2027-01-02T12:34:21+08:00",
       "five_minute_structure": {
         "status": "break_watch",
         "confirmed": false,
-        "atr14": 0.1085714286,
-        "latest_closed_bar": "2027-01-02T12:10:00+08:00",
+        "atr14": 0.1078571429,
+        "latest_closed_bar": "2027-01-02T12:25:00+08:00",
         "last_pivot_high": 38.66,
         "last_pivot_low": 38.47,
         "side": "short",
         "break_bar": "2027-01-02T11:30:00+08:00",
         "break_level": 38.49,
-        "bars_since_break": 8,
+        "bars_since_break": 11,
         "retest_touched": true,
         "retest_pivot_confirmed": false,
         "structure_hl_lh": true,
@@ -4809,30 +4809,6 @@
         "structure_label": "rule_confirmed_break_and_retest_not_BOS_CHoCH"
       },
       "five_minute_candles": [
-        {
-          "time": "2027-01-02T07:15:00+08:00",
-          "open": 38.9,
-          "high": 39.04,
-          "low": 38.68,
-          "close": 39.04,
-          "quote_volume": 366330.149
-        },
-        {
-          "time": "2027-01-02T07:20:00+08:00",
-          "open": 39.04,
-          "high": 39.18,
-          "low": 39.03,
-          "close": 39.04,
-          "quote_volume": 334576.709
-        },
-        {
-          "time": "2027-01-02T07:25:00+08:00",
-          "open": 39.05,
-          "high": 39.08,
-          "low": 38.91,
-          "close": 38.93,
-          "quote_volume": 68475.85
-        },
         {
           "time": "2027-01-02T07:30:00+08:00",
           "open": 38.93,
@@ -5288,6 +5264,30 @@
           "low": 38.52,
           "close": 38.56,
           "quote_volume": 91407.998
+        },
+        {
+          "time": "2027-01-02T12:15:00+08:00",
+          "open": 38.56,
+          "high": 38.6,
+          "low": 38.49,
+          "close": 38.49,
+          "quote_volume": 50282.701
+        },
+        {
+          "time": "2027-01-02T12:20:00+08:00",
+          "open": 38.49,
+          "high": 38.57,
+          "low": 38.48,
+          "close": 38.52,
+          "quote_volume": 29332.337
+        },
+        {
+          "time": "2027-01-02T12:25:00+08:00",
+          "open": 38.52,
+          "high": 38.65,
+          "low": 38.52,
+          "close": 38.61,
+          "quote_volume": 25026.802
         }
       ]
     },
@@ -5296,21 +5296,21 @@
       "priority": "core",
       "intervals": {
         "5m": {
-          "bar_time_bj": "2027-01-02T12:10:00+08:00",
-          "closed_candle_close": 0.1204,
-          "ema20": 0.1207613349,
-          "ema50": 0.1211384165,
-          "atr14": 0.0003214286,
-          "bb20_upper": 0.1211623082,
-          "bb20_middle": 0.120755,
-          "bb20_lower": 0.1203476918,
-          "bb_width_pct": 0.6746,
-          "bb_upper_change_pct_of_price_per_bar": 0.011471,
-          "bb_lower_change_pct_of_price_per_bar": -0.044694,
+          "bar_time_bj": "2027-01-02T12:25:00+08:00",
+          "closed_candle_close": 0.1203,
+          "ema20": 0.120626074,
+          "ema50": 0.121030865,
+          "atr14": 0.0003142857,
+          "bb20_upper": 0.1212107402,
+          "bb20_middle": 0.12067,
+          "bb20_lower": 0.1201292598,
+          "bb_width_pct": 0.8962,
+          "bb_upper_change_pct_of_price_per_bar": 0.009029,
+          "bb_lower_change_pct_of_price_per_bar": -0.033966,
           "bb_expanding": true,
           "bb_uptrend_expansion": false,
           "bb_downtrend_expansion": false,
-          "volume_ratio_vs_prior20": 1.091,
+          "volume_ratio_vs_prior20": 0.499,
           "last_pivots": [
             {
               "type": "H",
@@ -5374,7 +5374,7 @@
             }
           ],
           "recent_swing_high": 0.1213,
-          "recent_swing_low": 0.1204,
+          "recent_swing_low": 0.1201,
           "close_above_prior20_high": false,
           "close_below_prior20_low": false,
           "latest_pivot_highs": [
@@ -5405,21 +5405,21 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         },
         "15m": {
-          "bar_time_bj": "2027-01-02T12:00:00+08:00",
-          "closed_candle_close": 0.1204,
-          "ema20": 0.121336942,
-          "ema50": 0.1233351772,
-          "atr14": 0.0006428571,
-          "bb20_upper": 0.1220203225,
-          "bb20_middle": 0.12078,
-          "bb20_lower": 0.1195396775,
-          "bb_width_pct": 2.0539,
-          "bb_upper_change_pct_of_price_per_bar": -0.127053,
-          "bb_lower_change_pct_of_price_per_bar": 0.002468,
+          "bar_time_bj": "2027-01-02T12:15:00+08:00",
+          "closed_candle_close": 0.1203,
+          "ema20": 0.1212381856,
+          "ema50": 0.1232161506,
+          "atr14": 0.0006071429,
+          "bb20_upper": 0.1218913552,
+          "bb20_middle": 0.12071,
+          "bb20_lower": 0.1195286448,
+          "bb_width_pct": 1.9573,
+          "bb_upper_change_pct_of_price_per_bar": -0.107205,
+          "bb_lower_change_pct_of_price_per_bar": -0.009171,
           "bb_expanding": false,
           "bb_uptrend_expansion": false,
-          "bb_downtrend_expansion": false,
-          "volume_ratio_vs_prior20": 1.066,
+          "bb_downtrend_expansion": true,
+          "volume_ratio_vs_prior20": 0.549,
           "last_pivots": [
             {
               "type": "L",
@@ -5836,45 +5836,30 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         }
       },
-      "last_price": 0.1202,
-      "price_change_pct_24h": -2.7508,
+      "last_price": 0.12,
+      "price_change_pct_24h": -2.7553,
       "high_24h": 0.1312,
       "low_24h": 0.1196,
-      "turnover_usdt_24h_approx": 38435045.02,
-      "ticker_time_bj": "2027-01-02T12:19:27+08:00",
+      "turnover_usdt_24h_approx": 38567707.2,
+      "ticker_time_bj": "2027-01-02T12:34:22+08:00",
       "five_minute_structure": {
-        "status": "no_recent_break",
+        "status": "break_watch",
         "confirmed": false,
-        "atr14": 0.0003214286,
-        "latest_closed_bar": "2027-01-02T12:10:00+08:00",
+        "atr14": 0.0003142857,
+        "latest_closed_bar": "2027-01-02T12:25:00+08:00",
         "last_pivot_high": 0.1213,
-        "last_pivot_low": 0.1204
+        "last_pivot_low": 0.1204,
+        "side": "short",
+        "break_bar": "2027-01-02T12:15:00+08:00",
+        "break_level": 0.1204,
+        "bars_since_break": 2,
+        "retest_touched": true,
+        "retest_pivot_confirmed": false,
+        "structure_hl_lh": false,
+        "regained_level": true,
+        "structure_label": "rule_confirmed_break_and_retest_not_BOS_CHoCH"
       },
       "five_minute_candles": [
-        {
-          "time": "2027-01-02T07:15:00+08:00",
-          "open": 0.1219,
-          "high": 0.1224,
-          "low": 0.1214,
-          "close": 0.1224,
-          "quote_volume": 423004.43
-        },
-        {
-          "time": "2027-01-02T07:20:00+08:00",
-          "open": 0.1223,
-          "high": 0.1229,
-          "low": 0.1223,
-          "close": 0.1224,
-          "quote_volume": 299514.754
-        },
-        {
-          "time": "2027-01-02T07:25:00+08:00",
-          "open": 0.1224,
-          "high": 0.1224,
-          "low": 0.1216,
-          "close": 0.1217,
-          "quote_volume": 253202.0
-        },
         {
           "time": "2027-01-02T07:30:00+08:00",
           "open": 0.1217,
@@ -6330,6 +6315,30 @@
           "low": 0.1203,
           "close": 0.1204,
           "quote_volume": 114713.694
+        },
+        {
+          "time": "2027-01-02T12:15:00+08:00",
+          "open": 0.1204,
+          "high": 0.1206,
+          "low": 0.1201,
+          "close": 0.1201,
+          "quote_volume": 128806.629
+        },
+        {
+          "time": "2027-01-02T12:20:00+08:00",
+          "open": 0.1201,
+          "high": 0.1204,
+          "low": 0.1201,
+          "close": 0.1203,
+          "quote_volume": 125572.185
+        },
+        {
+          "time": "2027-01-02T12:25:00+08:00",
+          "open": 0.1202,
+          "high": 0.1204,
+          "low": 0.1201,
+          "close": 0.1203,
+          "quote_volume": 53247.276
         }
       ]
     },
@@ -6338,21 +6347,21 @@
       "priority": "core",
       "intervals": {
         "5m": {
-          "bar_time_bj": "2027-01-02T12:10:00+08:00",
-          "closed_candle_close": 176.97,
-          "ema20": 177.5685343143,
-          "ema50": 178.1339934377,
-          "atr14": 0.4257142857,
-          "bb20_upper": 178.2088697979,
-          "bb20_middle": 177.4745,
-          "bb20_lower": 176.7401302021,
-          "bb_width_pct": 0.8276,
-          "bb_upper_change_pct_of_price_per_bar": -0.064241,
-          "bb_lower_change_pct_of_price_per_bar": -0.011478,
-          "bb_expanding": false,
+          "bar_time_bj": "2027-01-02T12:25:00+08:00",
+          "closed_candle_close": 177.06,
+          "ema20": 177.4112802629,
+          "ema50": 177.9849429827,
+          "atr14": 0.3928571429,
+          "bb20_upper": 178.1421657853,
+          "bb20_middle": 177.37,
+          "bb20_lower": 176.5978342147,
+          "bb_width_pct": 0.8707,
+          "bb_upper_change_pct_of_price_per_bar": 0.000452,
+          "bb_lower_change_pct_of_price_per_bar": -0.012877,
+          "bb_expanding": true,
           "bb_uptrend_expansion": false,
-          "bb_downtrend_expansion": true,
-          "volume_ratio_vs_prior20": 1.982,
+          "bb_downtrend_expansion": false,
+          "volume_ratio_vs_prior20": 0.419,
           "last_pivots": [
             {
               "type": "H",
@@ -6447,21 +6456,21 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         },
         "15m": {
-          "bar_time_bj": "2027-01-02T12:00:00+08:00",
-          "closed_candle_close": 176.97,
-          "ema20": 178.3287412836,
-          "ema50": 180.2916260365,
-          "atr14": 0.8878571429,
-          "bb20_upper": 179.7490340191,
-          "bb20_middle": 178.0,
-          "bb20_lower": 176.2509659809,
-          "bb_width_pct": 1.9652,
-          "bb_upper_change_pct_of_price_per_bar": -0.121871,
-          "bb_lower_change_pct_of_price_per_bar": -0.031828,
+          "bar_time_bj": "2027-01-02T12:15:00+08:00",
+          "closed_candle_close": 177.06,
+          "ema20": 178.2078838995,
+          "ema50": 180.1553690791,
+          "atr14": 0.8035714286,
+          "bb20_upper": 179.5840838232,
+          "bb20_middle": 177.89,
+          "bb20_lower": 176.1959161768,
+          "bb_width_pct": 1.9046,
+          "bb_upper_change_pct_of_price_per_bar": -0.093161,
+          "bb_lower_change_pct_of_price_per_bar": -0.031091,
           "bb_expanding": false,
           "bb_uptrend_expansion": false,
           "bb_downtrend_expansion": true,
-          "volume_ratio_vs_prior20": 0.767,
+          "volume_ratio_vs_prior20": 0.768,
           "last_pivots": [
             {
               "type": "H",
@@ -6883,54 +6892,30 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         }
       },
-      "last_price": 176.88,
-      "price_change_pct_24h": -3.434,
+      "last_price": 176.68,
+      "price_change_pct_24h": -3.4588,
       "high_24h": 186.21,
       "low_24h": 176.33,
-      "turnover_usdt_24h_approx": 16202186.77,
-      "ticker_time_bj": "2027-01-02T12:19:28+08:00",
+      "turnover_usdt_24h_approx": 16295593.93,
+      "ticker_time_bj": "2027-01-02T12:34:23+08:00",
       "five_minute_structure": {
         "status": "break_watch",
         "confirmed": false,
-        "atr14": 0.4257142857,
-        "latest_closed_bar": "2027-01-02T12:10:00+08:00",
+        "atr14": 0.3928571429,
+        "latest_closed_bar": "2027-01-02T12:25:00+08:00",
         "last_pivot_high": 178.38,
         "last_pivot_low": 177.02,
         "side": "short",
         "break_bar": "2027-01-02T12:10:00+08:00",
         "break_level": 177.02,
-        "bars_since_break": 0,
-        "retest_touched": false,
+        "bars_since_break": 3,
+        "retest_touched": true,
         "retest_pivot_confirmed": false,
         "structure_hl_lh": false,
-        "regained_level": true,
+        "regained_level": false,
         "structure_label": "rule_confirmed_break_and_retest_not_BOS_CHoCH"
       },
       "five_minute_candles": [
-        {
-          "time": "2027-01-02T07:15:00+08:00",
-          "open": 179.7,
-          "high": 180.1,
-          "low": 178.87,
-          "close": 180.09,
-          "quote_volume": 94783.8924
-        },
-        {
-          "time": "2027-01-02T07:20:00+08:00",
-          "open": 180.1,
-          "high": 180.67,
-          "low": 180.1,
-          "close": 180.16,
-          "quote_volume": 94118.862
-        },
-        {
-          "time": "2027-01-02T07:25:00+08:00",
-          "open": 180.16,
-          "high": 180.22,
-          "low": 179.23,
-          "close": 179.26,
-          "quote_volume": 66726.0328
-        },
         {
           "time": "2027-01-02T07:30:00+08:00",
           "open": 179.27,
@@ -7386,6 +7371,30 @@
           "low": 176.83,
           "close": 176.97,
           "quote_volume": 99006.422
+        },
+        {
+          "time": "2027-01-02T12:15:00+08:00",
+          "open": 176.98,
+          "high": 177.19,
+          "low": 176.83,
+          "close": 176.89,
+          "quote_volume": 117023.6225
+        },
+        {
+          "time": "2027-01-02T12:20:00+08:00",
+          "open": 176.86,
+          "high": 177.17,
+          "low": 176.86,
+          "close": 176.92,
+          "quote_volume": 24585.9354
+        },
+        {
+          "time": "2027-01-02T12:25:00+08:00",
+          "open": 176.91,
+          "high": 177.26,
+          "low": 176.88,
+          "close": 177.06,
+          "quote_volume": 24379.8855
         }
       ]
     },
@@ -7394,21 +7403,21 @@
       "priority": "core",
       "intervals": {
         "5m": {
-          "bar_time_bj": "2027-01-02T12:10:00+08:00",
-          "closed_candle_close": 7.141,
-          "ema20": 7.1617307443,
-          "ema50": 7.1819691548,
-          "atr14": 0.0165714286,
-          "bb20_upper": 7.1911060777,
-          "bb20_middle": 7.1656,
-          "bb20_lower": 7.1400939223,
-          "bb_width_pct": 0.7119,
-          "bb_upper_change_pct_of_price_per_bar": -0.0152,
-          "bb_lower_change_pct_of_price_per_bar": -0.047816,
-          "bb_expanding": false,
+          "bar_time_bj": "2027-01-02T12:25:00+08:00",
+          "closed_candle_close": 7.13,
+          "ema20": 7.1524618343,
+          "ema50": 7.1752542917,
+          "atr14": 0.0142857143,
+          "bb20_upper": 7.1927514245,
+          "bb20_middle": 7.15765,
+          "bb20_lower": 7.1225485755,
+          "bb_width_pct": 0.9808,
+          "bb_upper_change_pct_of_price_per_bar": 0.001962,
+          "bb_lower_change_pct_of_price_per_bar": -0.056661,
+          "bb_expanding": true,
           "bb_uptrend_expansion": false,
-          "bb_downtrend_expansion": true,
-          "volume_ratio_vs_prior20": 1.328,
+          "bb_downtrend_expansion": false,
+          "volume_ratio_vs_prior20": 1.145,
           "last_pivots": [
             {
               "type": "L",
@@ -7472,9 +7481,9 @@
             }
           ],
           "recent_swing_high": 7.199,
-          "recent_swing_low": 7.145,
+          "recent_swing_low": 7.12,
           "close_above_prior20_high": false,
-          "close_below_prior20_low": true,
+          "close_below_prior20_low": false,
           "latest_pivot_highs": [
             {
               "type": "H",
@@ -7503,21 +7512,21 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         },
         "15m": {
-          "bar_time_bj": "2027-01-02T12:00:00+08:00",
-          "closed_candle_close": 7.141,
-          "ema20": 7.1920660215,
-          "ema50": 7.2887605154,
-          "atr14": 0.0344285714,
-          "bb20_upper": 7.2218824079,
-          "bb20_middle": 7.1605,
-          "bb20_lower": 7.0991175921,
-          "bb_width_pct": 1.7145,
-          "bb_upper_change_pct_of_price_per_bar": -0.040806,
-          "bb_lower_change_pct_of_price_per_bar": -0.026411,
+          "bar_time_bj": "2027-01-02T12:15:00+08:00",
+          "closed_candle_close": 7.13,
+          "ema20": 7.1861546235,
+          "ema50": 7.2824012415,
+          "atr14": 0.0325,
+          "bb20_upper": 7.2218076428,
+          "bb20_middle": 7.159,
+          "bb20_lower": 7.0961923572,
+          "bb_width_pct": 1.7546,
+          "bb_upper_change_pct_of_price_per_bar": -0.001049,
+          "bb_lower_change_pct_of_price_per_bar": -0.041027,
           "bb_expanding": false,
           "bb_uptrend_expansion": false,
           "bb_downtrend_expansion": true,
-          "volume_ratio_vs_prior20": 0.422,
+          "volume_ratio_vs_prior20": 0.794,
           "last_pivots": [
             {
               "type": "L",
@@ -7580,7 +7589,7 @@
               "time": "2027-01-02T11:00:00+08:00"
             }
           ],
-          "recent_swing_high": 7.24,
+          "recent_swing_high": 7.228,
           "recent_swing_low": 7.056,
           "close_above_prior20_high": false,
           "close_below_prior20_low": false,
@@ -7939,23 +7948,23 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         }
       },
-      "last_price": 7.126,
-      "price_change_pct_24h": -3.3763,
+      "last_price": 7.124,
+      "price_change_pct_24h": -3.4034,
       "high_24h": 7.634,
       "low_24h": 7.056,
-      "turnover_usdt_24h_approx": 22181376.69,
-      "ticker_time_bj": "2027-01-02T12:19:28+08:00",
+      "turnover_usdt_24h_approx": 22386164.8,
+      "ticker_time_bj": "2027-01-02T12:34:24+08:00",
       "five_minute_structure": {
         "status": "break_watch",
         "confirmed": false,
-        "atr14": 0.0165714286,
-        "latest_closed_bar": "2027-01-02T12:10:00+08:00",
+        "atr14": 0.0142857143,
+        "latest_closed_bar": "2027-01-02T12:25:00+08:00",
         "last_pivot_high": 7.164,
         "last_pivot_low": 7.147,
         "side": "short",
         "break_bar": "2027-01-02T12:05:00+08:00",
         "break_level": 7.147,
-        "bars_since_break": 1,
+        "bars_since_break": 4,
         "retest_touched": true,
         "retest_pivot_confirmed": false,
         "structure_hl_lh": false,
@@ -7963,30 +7972,6 @@
         "structure_label": "rule_confirmed_break_and_retest_not_BOS_CHoCH"
       },
       "five_minute_candles": [
-        {
-          "time": "2027-01-02T07:15:00+08:00",
-          "open": 7.19,
-          "high": 7.207,
-          "low": 7.147,
-          "close": 7.205,
-          "quote_volume": 601366.3732
-        },
-        {
-          "time": "2027-01-02T07:20:00+08:00",
-          "open": 7.204,
-          "high": 7.228,
-          "low": 7.203,
-          "close": 7.209,
-          "quote_volume": 113492.6501
-        },
-        {
-          "time": "2027-01-02T07:25:00+08:00",
-          "open": 7.208,
-          "high": 7.211,
-          "low": 7.158,
-          "close": 7.16,
-          "quote_volume": 232188.5923
-        },
         {
           "time": "2027-01-02T07:30:00+08:00",
           "open": 7.161,
@@ -8442,6 +8427,30 @@
           "low": 7.135,
           "close": 7.141,
           "quote_volume": 54715.2506
+        },
+        {
+          "time": "2027-01-02T12:15:00+08:00",
+          "open": 7.141,
+          "high": 7.144,
+          "low": 7.12,
+          "close": 7.12,
+          "quote_volume": 80599.0328
+        },
+        {
+          "time": "2027-01-02T12:20:00+08:00",
+          "open": 7.12,
+          "high": 7.134,
+          "low": 7.12,
+          "close": 7.127,
+          "quote_volume": 93110.0018
+        },
+        {
+          "time": "2027-01-02T12:25:00+08:00",
+          "open": 7.127,
+          "high": 7.134,
+          "low": 7.125,
+          "close": 7.13,
+          "quote_volume": 51553.3522
         }
       ]
     },
@@ -8450,27 +8459,22 @@
       "priority": "extra",
       "intervals": {
         "5m": {
-          "bar_time_bj": "2027-01-02T12:10:00+08:00",
-          "closed_candle_close": 0.04376,
-          "ema20": 0.0438142399,
-          "ema50": 0.0438861373,
-          "atr14": 9.28571e-05,
-          "bb20_upper": 0.0439794434,
-          "bb20_middle": 0.043836,
-          "bb20_lower": 0.0436925566,
-          "bb_width_pct": 0.6545,
-          "bb_upper_change_pct_of_price_per_bar": -0.04454,
-          "bb_lower_change_pct_of_price_per_bar": -0.005734,
+          "bar_time_bj": "2027-01-02T12:25:00+08:00",
+          "closed_candle_close": 0.04381,
+          "ema20": 0.0438067342,
+          "ema50": 0.0438725869,
+          "atr14": 8.14286e-05,
+          "bb20_upper": 0.0439328589,
+          "bb20_middle": 0.043816,
+          "bb20_lower": 0.0436991411,
+          "bb_width_pct": 0.5334,
+          "bb_upper_change_pct_of_price_per_bar": 0.0,
+          "bb_lower_change_pct_of_price_per_bar": 0.0,
           "bb_expanding": false,
           "bb_uptrend_expansion": false,
-          "bb_downtrend_expansion": true,
-          "volume_ratio_vs_prior20": 1.644,
+          "bb_downtrend_expansion": false,
+          "volume_ratio_vs_prior20": 0.749,
           "last_pivots": [
-            {
-              "type": "H",
-              "price": 0.04405,
-              "time": "2027-01-02T07:55:00+08:00"
-            },
             {
               "type": "L",
               "price": 0.04308,
@@ -8525,6 +8529,11 @@
               "type": "L",
               "price": 0.04377,
               "time": "2027-01-02T11:20:00+08:00"
+            },
+            {
+              "type": "L",
+              "price": 0.04368,
+              "time": "2027-01-02T12:05:00+08:00"
             }
           ],
           "recent_swing_high": 0.04401,
@@ -8546,34 +8555,34 @@
           "latest_pivot_lows": [
             {
               "type": "L",
-              "price": 0.0437,
-              "time": "2027-01-02T10:55:00+08:00"
+              "price": 0.04377,
+              "time": "2027-01-02T11:20:00+08:00"
             },
             {
               "type": "L",
-              "price": 0.04377,
-              "time": "2027-01-02T11:20:00+08:00"
+              "price": 0.04368,
+              "time": "2027-01-02T12:05:00+08:00"
             }
           ],
-          "structure_hint": "LH / HL",
+          "structure_hint": "LH / LL",
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         },
         "15m": {
-          "bar_time_bj": "2027-01-02T12:00:00+08:00",
-          "closed_candle_close": 0.04376,
-          "ema20": 0.043939361,
-          "ema50": 0.0445961074,
-          "atr14": 0.0001992857,
-          "bb20_upper": 0.0441019778,
-          "bb20_middle": 0.043742,
-          "bb20_lower": 0.0433820222,
-          "bb_width_pct": 1.6459,
-          "bb_upper_change_pct_of_price_per_bar": 0.004461,
-          "bb_lower_change_pct_of_price_per_bar": 0.038957,
+          "bar_time_bj": "2027-01-02T12:15:00+08:00",
+          "closed_candle_close": 0.04381,
+          "ema20": 0.0439270379,
+          "ema50": 0.0445641365,
+          "atr14": 0.0001871429,
+          "bb20_upper": 0.0441078379,
+          "bb20_middle": 0.043747,
+          "bb20_lower": 0.0433861621,
+          "bb_width_pct": 1.6497,
+          "bb_upper_change_pct_of_price_per_bar": 0.013376,
+          "bb_lower_change_pct_of_price_per_bar": 0.00945,
           "bb_expanding": false,
           "bb_uptrend_expansion": true,
           "bb_downtrend_expansion": false,
-          "volume_ratio_vs_prior20": 0.674,
+          "volume_ratio_vs_prior20": 0.278,
           "last_pivots": [
             {
               "type": "L",
@@ -8995,54 +9004,30 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         }
       },
-      "last_price": 0.04377,
-      "price_change_pct_24h": -4.9305,
+      "last_price": 0.04374,
+      "price_change_pct_24h": -4.8717,
       "high_24h": 0.04685,
       "low_24h": 0.04308,
-      "turnover_usdt_24h_approx": 145858246.34,
-      "ticker_time_bj": "2027-01-02T12:19:29+08:00",
+      "turnover_usdt_24h_approx": 145958901.59,
+      "ticker_time_bj": "2027-01-02T12:34:25+08:00",
       "five_minute_structure": {
         "status": "break_watch",
         "confirmed": false,
-        "atr14": 9.28571e-05,
-        "latest_closed_bar": "2027-01-02T12:10:00+08:00",
+        "atr14": 8.14286e-05,
+        "latest_closed_bar": "2027-01-02T12:25:00+08:00",
         "last_pivot_high": 0.04393,
-        "last_pivot_low": 0.04377,
+        "last_pivot_low": 0.04368,
         "side": "short",
         "break_bar": "2027-01-02T12:00:00+08:00",
         "break_level": 0.04377,
-        "bars_since_break": 2,
+        "bars_since_break": 5,
         "retest_touched": true,
         "retest_pivot_confirmed": false,
         "structure_hl_lh": false,
-        "regained_level": true,
+        "regained_level": false,
         "structure_label": "rule_confirmed_break_and_retest_not_BOS_CHoCH"
       },
       "five_minute_candles": [
-        {
-          "time": "2027-01-02T07:15:00+08:00",
-          "open": 0.04358,
-          "high": 0.04376,
-          "low": 0.04339,
-          "close": 0.04375,
-          "quote_volume": 1702374.1972
-        },
-        {
-          "time": "2027-01-02T07:20:00+08:00",
-          "open": 0.04375,
-          "high": 0.04394,
-          "low": 0.04375,
-          "close": 0.04382,
-          "quote_volume": 753810.4694
-        },
-        {
-          "time": "2027-01-02T07:25:00+08:00",
-          "open": 0.04381,
-          "high": 0.04385,
-          "low": 0.04367,
-          "close": 0.04371,
-          "quote_volume": 678167.4963
-        },
         {
           "time": "2027-01-02T07:30:00+08:00",
           "open": 0.0437,
@@ -9498,6 +9483,30 @@
           "low": 0.04372,
           "close": 0.04376,
           "quote_volume": 439849.2389
+        },
+        {
+          "time": "2027-01-02T12:15:00+08:00",
+          "open": 0.04376,
+          "high": 0.04381,
+          "low": 0.04375,
+          "close": 0.04375,
+          "quote_volume": 155381.9309
+        },
+        {
+          "time": "2027-01-02T12:20:00+08:00",
+          "open": 0.04375,
+          "high": 0.04382,
+          "low": 0.04375,
+          "close": 0.04379,
+          "quote_volume": 141824.9317
+        },
+        {
+          "time": "2027-01-02T12:25:00+08:00",
+          "open": 0.04378,
+          "high": 0.04388,
+          "low": 0.04378,
+          "close": 0.04381,
+          "quote_volume": 203113.011
         }
       ]
     },
@@ -9506,21 +9515,21 @@
       "priority": "extra",
       "intervals": {
         "5m": {
-          "bar_time_bj": "2027-01-02T12:10:00+08:00",
-          "closed_candle_close": 5.316,
-          "ema20": 5.330836778,
-          "ema50": 5.3533875008,
-          "atr14": 0.0112857143,
-          "bb20_upper": 5.3426858552,
-          "bb20_middle": 5.3282,
-          "bb20_lower": 5.3137141448,
-          "bb_width_pct": 0.5437,
-          "bb_upper_change_pct_of_price_per_bar": -0.053984,
-          "bb_lower_change_pct_of_price_per_bar": -0.006212,
-          "bb_expanding": false,
+          "bar_time_bj": "2027-01-02T12:25:00+08:00",
+          "closed_candle_close": 5.314,
+          "ema20": 5.3259850108,
+          "ema50": 5.3484381291,
+          "atr14": 0.0101428571,
+          "bb20_upper": 5.342165848,
+          "bb20_middle": 5.3252,
+          "bb20_lower": 5.308234152,
+          "bb_width_pct": 0.6372,
+          "bb_upper_change_pct_of_price_per_bar": 0.005887,
+          "bb_lower_change_pct_of_price_per_bar": -0.020942,
+          "bb_expanding": true,
           "bb_uptrend_expansion": false,
-          "bb_downtrend_expansion": true,
-          "volume_ratio_vs_prior20": 1.353,
+          "bb_downtrend_expansion": false,
+          "volume_ratio_vs_prior20": 4.348,
           "last_pivots": [
             {
               "type": "L",
@@ -9583,8 +9592,8 @@
               "time": "2027-01-02T11:15:00+08:00"
             }
           ],
-          "recent_swing_high": 5.351,
-          "recent_swing_low": 5.31,
+          "recent_swing_high": 5.341,
+          "recent_swing_low": 5.309,
           "close_above_prior20_high": false,
           "close_below_prior20_low": false,
           "latest_pivot_highs": [
@@ -9615,21 +9624,21 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         },
         "15m": {
-          "bar_time_bj": "2027-01-02T12:00:00+08:00",
-          "closed_candle_close": 5.316,
-          "ema20": 5.3622663162,
-          "ema50": 5.4459647422,
-          "atr14": 0.0247142857,
-          "bb20_upper": 5.3941082536,
-          "bb20_middle": 5.3414,
-          "bb20_lower": 5.2886917464,
-          "bb_width_pct": 1.9736,
-          "bb_upper_change_pct_of_price_per_bar": -0.119828,
-          "bb_lower_change_pct_of_price_per_bar": -0.019374,
+          "bar_time_bj": "2027-01-02T12:15:00+08:00",
+          "closed_candle_close": 5.314,
+          "ema20": 5.3576692256,
+          "ema50": 5.440675336,
+          "atr14": 0.0229285714,
+          "bb20_upper": 5.389380465,
+          "bb20_middle": 5.3382,
+          "bb20_lower": 5.287019535,
+          "bb_width_pct": 1.9175,
+          "bb_upper_change_pct_of_price_per_bar": -0.088969,
+          "bb_lower_change_pct_of_price_per_bar": -0.031468,
           "bb_expanding": false,
           "bb_uptrend_expansion": false,
           "bb_downtrend_expansion": true,
-          "volume_ratio_vs_prior20": 0.401,
+          "volume_ratio_vs_prior20": 0.827,
           "last_pivots": [
             {
               "type": "L",
@@ -9692,7 +9701,7 @@
               "time": "2027-01-02T11:15:00+08:00"
             }
           ],
-          "recent_swing_high": 5.437,
+          "recent_swing_high": 5.417,
           "recent_swing_low": 5.283,
           "close_above_prior20_high": false,
           "close_below_prior20_low": false,
@@ -10051,23 +10060,23 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         }
       },
-      "last_price": 5.312,
-      "price_change_pct_24h": -3.0834,
+      "last_price": 5.306,
+      "price_change_pct_24h": -3.1221,
       "high_24h": 5.704,
       "low_24h": 5.283,
-      "turnover_usdt_24h_approx": 12887219.03,
-      "ticker_time_bj": "2027-01-02T12:19:30+08:00",
+      "turnover_usdt_24h_approx": 12986995.84,
+      "ticker_time_bj": "2027-01-02T12:34:25+08:00",
       "five_minute_structure": {
         "status": "break_watch",
         "confirmed": false,
-        "atr14": 0.0112857143,
-        "latest_closed_bar": "2027-01-02T12:10:00+08:00",
+        "atr14": 0.0101428571,
+        "latest_closed_bar": "2027-01-02T12:25:00+08:00",
         "last_pivot_high": 5.339,
         "last_pivot_low": 5.31,
         "side": "short",
         "break_bar": "2027-01-02T11:10:00+08:00",
         "break_level": 5.328,
-        "bars_since_break": 12,
+        "bars_since_break": 15,
         "retest_touched": true,
         "retest_pivot_confirmed": false,
         "structure_hl_lh": false,
@@ -10075,30 +10084,6 @@
         "structure_label": "rule_confirmed_break_and_retest_not_BOS_CHoCH"
       },
       "five_minute_candles": [
-        {
-          "time": "2027-01-02T07:15:00+08:00",
-          "open": 5.391,
-          "high": 5.398,
-          "low": 5.348,
-          "close": 5.395,
-          "quote_volume": 238962.0106
-        },
-        {
-          "time": "2027-01-02T07:20:00+08:00",
-          "open": 5.396,
-          "high": 5.417,
-          "low": 5.394,
-          "close": 5.407,
-          "quote_volume": 129868.654
-        },
-        {
-          "time": "2027-01-02T07:25:00+08:00",
-          "open": 5.406,
-          "high": 5.409,
-          "low": 5.374,
-          "close": 5.378,
-          "quote_volume": 46604.0876
-        },
         {
           "time": "2027-01-02T07:30:00+08:00",
           "open": 5.378,
@@ -10554,6 +10539,30 @@
           "low": 5.314,
           "close": 5.316,
           "quote_volume": 35555.2604
+        },
+        {
+          "time": "2027-01-02T12:15:00+08:00",
+          "open": 5.317,
+          "high": 5.323,
+          "low": 5.31,
+          "close": 5.31,
+          "quote_volume": 11079.996
+        },
+        {
+          "time": "2027-01-02T12:20:00+08:00",
+          "open": 5.309,
+          "high": 5.317,
+          "low": 5.309,
+          "close": 5.312,
+          "quote_volume": 9048.6649
+        },
+        {
+          "time": "2027-01-02T12:25:00+08:00",
+          "open": 5.312,
+          "high": 5.323,
+          "low": 5.311,
+          "close": 5.314,
+          "quote_volume": 111256.5331
         }
       ]
     },
@@ -10562,27 +10571,22 @@
       "priority": "extra",
       "intervals": {
         "5m": {
-          "bar_time_bj": "2027-01-02T12:10:00+08:00",
-          "closed_candle_close": 0.5264,
-          "ema20": 0.5279057005,
-          "ema50": 0.5306000045,
-          "atr14": 0.0013,
-          "bb20_upper": 0.5296924452,
-          "bb20_middle": 0.52781,
-          "bb20_lower": 0.5259275548,
-          "bb_width_pct": 0.7133,
-          "bb_upper_change_pct_of_price_per_bar": -0.075578,
-          "bb_lower_change_pct_of_price_per_bar": -0.00041,
+          "bar_time_bj": "2027-01-02T12:25:00+08:00",
+          "closed_candle_close": 0.5271,
+          "ema20": 0.5276437348,
+          "ema50": 0.5301537154,
+          "atr14": 0.0011714286,
+          "bb20_upper": 0.5288533648,
+          "bb20_middle": 0.52744,
+          "bb20_lower": 0.5260266352,
+          "bb_width_pct": 0.5359,
+          "bb_upper_change_pct_of_price_per_bar": -0.021848,
+          "bb_lower_change_pct_of_price_per_bar": -0.002816,
           "bb_expanding": false,
           "bb_uptrend_expansion": false,
           "bb_downtrend_expansion": true,
-          "volume_ratio_vs_prior20": 0.995,
+          "volume_ratio_vs_prior20": 0.87,
           "last_pivots": [
-            {
-              "type": "L",
-              "price": 0.5355,
-              "time": "2027-01-02T06:40:00+08:00"
-            },
             {
               "type": "L",
               "price": 0.5326,
@@ -10637,9 +10641,14 @@
               "type": "H",
               "price": 0.5294,
               "time": "2027-01-02T11:10:00+08:00"
+            },
+            {
+              "type": "L",
+              "price": 0.5256,
+              "time": "2027-01-02T12:05:00+08:00"
             }
           ],
-          "recent_swing_high": 0.5308,
+          "recent_swing_high": 0.5302,
           "recent_swing_low": 0.5256,
           "close_above_prior20_high": false,
           "close_below_prior20_low": false,
@@ -10658,34 +10667,34 @@
           "latest_pivot_lows": [
             {
               "type": "L",
-              "price": 0.5294,
-              "time": "2027-01-02T09:55:00+08:00"
+              "price": 0.5285,
+              "time": "2027-01-02T10:25:00+08:00"
             },
             {
               "type": "L",
-              "price": 0.5285,
-              "time": "2027-01-02T10:25:00+08:00"
+              "price": 0.5256,
+              "time": "2027-01-02T12:05:00+08:00"
             }
           ],
           "structure_hint": "LH / LL",
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         },
         "15m": {
-          "bar_time_bj": "2027-01-02T12:00:00+08:00",
-          "closed_candle_close": 0.5264,
-          "ema20": 0.5316063593,
-          "ema50": 0.5404478174,
-          "atr14": 0.0027642857,
-          "bb20_upper": 0.5367960216,
-          "bb20_middle": 0.52976,
-          "bb20_lower": 0.5227239784,
-          "bb_width_pct": 2.6563,
-          "bb_upper_change_pct_of_price_per_bar": -0.122,
-          "bb_lower_change_pct_of_price_per_bar": -0.045173,
+          "bar_time_bj": "2027-01-02T12:15:00+08:00",
+          "closed_candle_close": 0.5271,
+          "ema20": 0.5311771673,
+          "ema50": 0.5399186577,
+          "atr14": 0.0025642857,
+          "bb20_upper": 0.5360803204,
+          "bb20_middle": 0.52937,
+          "bb20_lower": 0.5226596796,
+          "bb_width_pct": 2.5352,
+          "bb_upper_change_pct_of_price_per_bar": -0.135781,
+          "bb_lower_change_pct_of_price_per_bar": -0.012199,
           "bb_expanding": false,
           "bb_uptrend_expansion": false,
           "bb_downtrend_expansion": true,
-          "volume_ratio_vs_prior20": 0.5,
+          "volume_ratio_vs_prior20": 0.416,
           "last_pivots": [
             {
               "type": "H",
@@ -10748,7 +10757,7 @@
               "time": "2027-01-02T10:00:00+08:00"
             }
           ],
-          "recent_swing_high": 0.54,
+          "recent_swing_high": 0.5396,
           "recent_swing_low": 0.5229,
           "close_above_prior20_high": false,
           "close_below_prior20_low": false,
@@ -11107,23 +11116,23 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         }
       },
-      "last_price": 0.5264,
-      "price_change_pct_24h": -3.9591,
+      "last_price": 0.5262,
+      "price_change_pct_24h": -3.9781,
       "high_24h": 0.569,
       "low_24h": 0.5229,
-      "turnover_usdt_24h_approx": 32360475.27,
-      "ticker_time_bj": "2027-01-02T12:19:31+08:00",
+      "turnover_usdt_24h_approx": 32470159.73,
+      "ticker_time_bj": "2027-01-02T12:34:26+08:00",
       "five_minute_structure": {
         "status": "break_watch",
         "confirmed": false,
-        "atr14": 0.0013,
-        "latest_closed_bar": "2027-01-02T12:10:00+08:00",
+        "atr14": 0.0011714286,
+        "latest_closed_bar": "2027-01-02T12:25:00+08:00",
         "last_pivot_high": 0.5294,
-        "last_pivot_low": 0.5285,
+        "last_pivot_low": 0.5256,
         "side": "short",
         "break_bar": "2027-01-02T11:40:00+08:00",
         "break_level": 0.5285,
-        "bars_since_break": 6,
+        "bars_since_break": 9,
         "retest_touched": true,
         "retest_pivot_confirmed": false,
         "structure_hl_lh": false,
@@ -11131,30 +11140,6 @@
         "structure_label": "rule_confirmed_break_and_retest_not_BOS_CHoCH"
       },
       "five_minute_candles": [
-        {
-          "time": "2027-01-02T07:15:00+08:00",
-          "open": 0.5353,
-          "high": 0.5375,
-          "low": 0.5326,
-          "close": 0.5374,
-          "quote_volume": 640293.7271
-        },
-        {
-          "time": "2027-01-02T07:20:00+08:00",
-          "open": 0.5374,
-          "high": 0.5396,
-          "low": 0.5374,
-          "close": 0.5381,
-          "quote_volume": 146898.4202
-        },
-        {
-          "time": "2027-01-02T07:25:00+08:00",
-          "open": 0.5381,
-          "high": 0.5385,
-          "low": 0.5345,
-          "close": 0.5349,
-          "quote_volume": 208784.8084
-        },
         {
           "time": "2027-01-02T07:30:00+08:00",
           "open": 0.5349,
@@ -11610,6 +11595,30 @@
           "low": 0.5258,
           "close": 0.5264,
           "quote_volume": 74712.1313
+        },
+        {
+          "time": "2027-01-02T12:15:00+08:00",
+          "open": 0.5264,
+          "high": 0.5272,
+          "low": 0.5261,
+          "close": 0.5262,
+          "quote_volume": 76904.8532
+        },
+        {
+          "time": "2027-01-02T12:20:00+08:00",
+          "open": 0.5262,
+          "high": 0.5278,
+          "low": 0.5261,
+          "close": 0.5273,
+          "quote_volume": 70473.0609
+        },
+        {
+          "time": "2027-01-02T12:25:00+08:00",
+          "open": 0.5273,
+          "high": 0.5279,
+          "low": 0.5271,
+          "close": 0.5271,
+          "quote_volume": 65155.3765
         }
       ]
     },
@@ -11618,27 +11627,22 @@
       "priority": "extra",
       "intervals": {
         "5m": {
-          "bar_time_bj": "2027-01-02T12:10:00+08:00",
-          "closed_candle_close": 447.45,
-          "ema20": 448.2485924303,
-          "ema50": 448.6809987682,
-          "atr14": 0.75,
-          "bb20_upper": 449.3391218658,
-          "bb20_middle": 448.3595,
-          "bb20_lower": 447.3798781342,
-          "bb_width_pct": 0.437,
-          "bb_upper_change_pct_of_price_per_bar": 0.001815,
-          "bb_lower_change_pct_of_price_per_bar": -0.032209,
-          "bb_expanding": true,
+          "bar_time_bj": "2027-01-02T12:25:00+08:00",
+          "closed_candle_close": 448.23,
+          "ema20": 448.1407658961,
+          "ema50": 448.5780725511,
+          "atr14": 0.6321428571,
+          "bb20_upper": 449.206094171,
+          "bb20_middle": 448.2145,
+          "bb20_lower": 447.222905829,
+          "bb_width_pct": 0.4425,
+          "bb_upper_change_pct_of_price_per_bar": -0.004751,
+          "bb_lower_change_pct_of_price_per_bar": -0.001272,
+          "bb_expanding": false,
           "bb_uptrend_expansion": false,
-          "bb_downtrend_expansion": false,
-          "volume_ratio_vs_prior20": 1.279,
+          "bb_downtrend_expansion": true,
+          "volume_ratio_vs_prior20": 0.543,
           "last_pivots": [
-            {
-              "type": "H",
-              "price": 450.48,
-              "time": "2027-01-02T07:20:00+08:00"
-            },
             {
               "type": "H",
               "price": 449.99,
@@ -11693,6 +11697,11 @@
               "type": "H",
               "price": 449.37,
               "time": "2027-01-02T11:35:00+08:00"
+            },
+            {
+              "type": "L",
+              "price": 447.24,
+              "time": "2027-01-02T12:10:00+08:00"
             }
           ],
           "recent_swing_high": 449.59,
@@ -11714,34 +11723,34 @@
           "latest_pivot_lows": [
             {
               "type": "L",
-              "price": 447.56,
-              "time": "2027-01-02T10:25:00+08:00"
+              "price": 447.22,
+              "time": "2027-01-02T11:00:00+08:00"
             },
             {
               "type": "L",
-              "price": 447.22,
-              "time": "2027-01-02T11:00:00+08:00"
+              "price": 447.24,
+              "time": "2027-01-02T12:10:00+08:00"
             }
           ],
-          "structure_hint": "HH / LL",
+          "structure_hint": "HH / HL",
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         },
         "15m": {
-          "bar_time_bj": "2027-01-02T12:00:00+08:00",
-          "closed_candle_close": 447.45,
-          "ema20": 449.0057191789,
-          "ema50": 453.2765660046,
-          "atr14": 1.585,
-          "bb20_upper": 451.2329519585,
-          "bb20_middle": 447.3275,
-          "bb20_lower": 443.4220480415,
-          "bb_width_pct": 1.7461,
-          "bb_upper_change_pct_of_price_per_bar": -0.026537,
-          "bb_lower_change_pct_of_price_per_bar": -0.00341,
+          "bar_time_bj": "2027-01-02T12:15:00+08:00",
+          "closed_candle_close": 448.23,
+          "ema20": 448.9318391714,
+          "ema50": 453.0778993334,
+          "atr14": 1.4685714286,
+          "bb20_upper": 451.2893820364,
+          "bb20_middle": 447.3645,
+          "bb20_lower": 443.4396179636,
+          "bb_width_pct": 1.7547,
+          "bb_upper_change_pct_of_price_per_bar": 0.01259,
+          "bb_lower_change_pct_of_price_per_bar": 0.00392,
           "bb_expanding": false,
-          "bb_uptrend_expansion": false,
-          "bb_downtrend_expansion": true,
-          "volume_ratio_vs_prior20": 1.456,
+          "bb_uptrend_expansion": true,
+          "bb_downtrend_expansion": false,
+          "volume_ratio_vs_prior20": 0.449,
           "last_pivots": [
             {
               "type": "H",
@@ -11804,7 +11813,7 @@
               "time": "2027-01-02T11:00:00+08:00"
             }
           ],
-          "recent_swing_high": 451.05,
+          "recent_swing_high": 450.48,
           "recent_swing_low": 440.43,
           "close_above_prior20_high": false,
           "close_below_prior20_low": false,
@@ -12163,54 +12172,30 @@
           "warning": "Structure is heuristic, not confirmed BOS/CHoCH or executable signals. BB values are price slopes, not visual angles."
         }
       },
-      "last_price": 447.74,
-      "price_change_pct_24h": -3.7015,
+      "last_price": 447.3,
+      "price_change_pct_24h": -3.7112,
       "high_24h": 466.06,
       "low_24h": 440.43,
-      "turnover_usdt_24h_approx": 24700709.88,
-      "ticker_time_bj": "2027-01-02T12:19:32+08:00",
+      "turnover_usdt_24h_approx": 24600511.47,
+      "ticker_time_bj": "2027-01-02T12:34:27+08:00",
       "five_minute_structure": {
         "status": "break_watch",
         "confirmed": false,
-        "atr14": 0.75,
-        "latest_closed_bar": "2027-01-02T12:10:00+08:00",
+        "atr14": 0.6321428571,
+        "latest_closed_bar": "2027-01-02T12:25:00+08:00",
         "last_pivot_high": 449.37,
-        "last_pivot_low": 447.22,
+        "last_pivot_low": 447.24,
         "side": "short",
         "break_bar": "2027-01-02T11:00:00+08:00",
         "break_level": 447.56,
-        "bars_since_break": 14,
+        "bars_since_break": 17,
         "retest_touched": true,
         "retest_pivot_confirmed": false,
         "structure_hl_lh": true,
-        "regained_level": true,
+        "regained_level": false,
         "structure_label": "rule_confirmed_break_and_retest_not_BOS_CHoCH"
       },
       "five_minute_candles": [
-        {
-          "time": "2027-01-02T07:15:00+08:00",
-          "open": 448.8,
-          "high": 449.69,
-          "low": 447.03,
-          "close": 449.69,
-          "quote_volume": 303872.8992
-        },
-        {
-          "time": "2027-01-02T07:20:00+08:00",
-          "open": 449.7,
-          "high": 450.48,
-          "low": 449.37,
-          "close": 449.52,
-          "quote_volume": 163192.4928
-        },
-        {
-          "time": "2027-01-02T07:25:00+08:00",
-          "open": 449.45,
-          "high": 449.73,
-          "low": 447.23,
-          "close": 447.49,
-          "quote_volume": 136083.0917
-        },
         {
           "time": "2027-01-02T07:30:00+08:00",
           "open": 447.55,
@@ -12666,6 +12651,30 @@
           "low": 447.24,
           "close": 447.45,
           "quote_volume": 77129.5731
+        },
+        {
+          "time": "2027-01-02T12:15:00+08:00",
+          "open": 447.46,
+          "high": 447.99,
+          "low": 447.46,
+          "close": 447.55,
+          "quote_volume": 79041.7821
+        },
+        {
+          "time": "2027-01-02T12:20:00+08:00",
+          "open": 447.55,
+          "high": 448.01,
+          "low": 447.51,
+          "close": 447.65,
+          "quote_volume": 34468.5925
+        },
+        {
+          "time": "2027-01-02T12:25:00+08:00",
+          "open": 447.65,
+          "high": 448.34,
+          "low": 447.61,
+          "close": 448.23,
+          "quote_volume": 35437.9759
         }
       ]
     }
